@@ -1,0 +1,1 @@
+"""Pallet Stack Search package."""
